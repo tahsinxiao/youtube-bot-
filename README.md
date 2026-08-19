@@ -1,193 +1,167 @@
-# 📢 AutoSubscriber YouTube Bot – YouTube Subscriber Growth Tool [Free] May 2026
+# TubeOps
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Downloads-84K+-8B5CF6?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/User%20Rating-4.6/5-C084FC?style=for-the-badge&logo=star" />
-  <img src="https://img.shields.io/badge/Latest%20Version-autosubscriber--youtube--bot--download-0F0F1A?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Supported-YouTube%20Bot%20%7C%20Subscriber%20Tool-informational?style=for-the-badge&logo=youtube" />
-</p>
+A Vercel-ready YouTube operations dashboard for public channel analytics, publishing checklists, and authorized proxy-fleet management.
 
-**📢 AutoSubscriber YouTube Bot – YouTube Subscriber Growth Tool** is a **free** automated subscriber bot designed for YouTube content creators who want to boost their channel growth. This tool includes auto-subscribe, multiple account support, proxy rotation, watch time simulation, like bot, comment bot, view bot, and subscriber counter — all with **zero cost**. No payment required. No subscription fees. Perfect for new YouTubers who want to kickstart their channel growth and reach monetization requirements faster. Fully updated for May 2026.
+> TubeOps deliberately does **not** automate or manufacture views, likes, comments, watch time, or subscribers. Those features violate platform rules and produce misleading engagement. This fork replaces the original download-style repository with a transparent web application for legitimate channel operations.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=C084FC&size=28&center=true&vCenter=true&width=900&lines=📢+AutoSubscriber+YouTube+Bot;📈+YouTube+Subscriber+Growth+Tool;⚡+Auto-subscribe+%7C+Multi-account+%7C+Proxy;💯+Free+%7C+Watch+time+%7C+Likes+%7C+Views;🚀+Boost+your+channel+growth">
-</p>
+## What changed
 
-<div align="center">
+The inherited repository contained mismatched, generated source files and encrypted payload-like files that did not form a runnable application. They have been removed. This project is now a typed Next.js app with:
 
-[![Download AutoSubscriber YouTube Bot](https://img.shields.io/badge/Download-8B5CF6?style=for-the-badge&logo=github)](https://github.com/ClampPresident/autosubscriber-youtube-bot/releases/tag/autosubscriber-youtube-bot-download)
+- **Overview dashboard** — channel metrics, performance trends, recent content, and infrastructure health.
+- **Public YouTube sync** — optional server-side YouTube Data API integration using a channel ID.
+- **Content workspace** — searchable publishing statuses and quality indicators.
+- **Advanced proxy control plane** — HTTP, HTTPS, and SOCKS5 gateway records; credentials; regions; tags; provider metadata; rotation weights; concurrency; sticky-session capability; health state; bulk import; credential-free export; and safe route previews.
+- **Rotation policies** — round robin, lowest latency, weighted, and geo-priority selection with cooldown, failover, region, concurrency, and DNS guardrails.
+- **Safe gateway validation** — config validation by default, with optional allowlisted TCP/TLS gateway reachability checks. The checker never sends a request through the proxy.
+- **Responsible workflows** — human-reviewed metadata, publishing, retention-review, and comment-triage checklists.
+- **Local-first demo** — works immediately with realistic demo data and persists workspace settings in the current browser.
+- **Responsive UI** — desktop, tablet, and mobile layouts with accessible controls and reduced-motion support.
 
-</div>
+## Stack
 
-<div align="center">
-<img width="1674" height="707" alt="image" src="https://github.com/user-attachments/assets/14c725d5-b9c4-4ab1-9260-b42a2c0225e2" />
+- Next.js 16 App Router
+- React 19 + TypeScript
+- Lucide icons
+- Plain responsive CSS
+- Vitest
 
-</div>
+## Run locally
 
----
+Requirements: Node.js 20.9 or newer.
 
-<table align="center">
-  <tr>
-    <td style="padding: 10px;">
-      <img width="320" height="280" alt="deepseek_svg_20260602_ee34ba" src="https://github.com/user-attachments/assets/d5291ece-b7f0-4833-81d8-59879fb2f91b" />
-    </td>
-    <td style="padding: 10px;">
-      <img width="320" height="280" alt="deepseek_svg_20260602_84e213" src="https://github.com/user-attachments/assets/2521285f-7525-4af7-ba60-c5810f730aba" />
-    </td>
-    <td style="padding: 10px;">
-      <img width="320" height="280" alt="deepseek_svg_20260602_03c847" src="https://github.com/user-attachments/assets/b2bf5c9a-888e-49b4-8649-50b382085870" />
-    </td>
-  </tr>
-</table>
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
 
----
+Open [http://localhost:3000](http://localhost:3000).
 
-| 📢 **What is it?** | Automated subscriber bot for YouTube |
-| 📈 **For whom?** | YouTubers wanting to boost channel growth |
-| ⚡ **Main feature** | Auto-subscribe + multi-account + proxy rotation |
-| 💰 **Price** | Zero cost (full version) |
+Quality checks:
 
----
+```bash
+npm run lint
+npm test
+npm run build
+npm audit
+```
 
-## 🎁 What's Inside?
+## Deploy to Vercel
 
-- 📢 **Auto-Subscribe** — Automatic subscribers to your channel
-- 👥 **Multi-Account Support** — Use multiple YouTube accounts simultaneously
-- 🔄 **Proxy Rotation** — Built-in proxy support to avoid detection
-- ⏱️ **Watch Time Simulator** — Generate organic watch time hours
-- 👍 **Auto Like Bot** — Automatic likes on your videos
-- 💬 **Auto Comment Bot** — Automated comments on your content
-- 👁️ **View Bot** — Increase video view counts
-- 📊 **Subscriber Counter** — Real-time subscriber tracking
-- ⏰ **Scheduler** — Set custom schedules for bot activity
-- 🎲 **Randomization** — Human-like behavior patterns
-- 🔒 **Account Manager** — Save and manage multiple accounts
-- 📈 **Analytics Dashboard** — Track your growth metrics
+### Vercel dashboard
 
----
+1. Import this GitHub repository into [Vercel](https://vercel.com/new).
+2. Keep the detected framework as **Next.js**.
+3. Add the optional environment variables below.
+4. Deploy. No build overrides are required.
 
-## 🛠️ Installation & Usage Guide
+### Vercel CLI
 
-### How to Install AutoSubscriber YouTube Bot for Free (3 Easy Steps)
+```bash
+npm i -g vercel
+vercel
+vercel --prod
+```
 
-1. **📢 Download** the bot from the button below
-2. **🔓 Extract the archive**
-3. **🚀 Run the application** → Add accounts → Start bot
+The project uses standard Next.js routes and needs no `vercel.json`.
 
-<div align="center">
+## Environment variables
 
-[![Download AutoSubscriber YouTube Bot](https://img.shields.io/badge/Download-8B5CF6?style=for-the-badge&logo=github)](https://github.com/ClampPresident/autosubscriber-youtube-bot/releases/tag/autosubscriber-youtube-bot-download)
+Copy `.env.example` to `.env.local` for development. Add the same values under **Vercel → Project → Settings → Environment Variables**.
 
-</div>
+### `YOUTUBE_API_KEY` (optional)
 
-### Detailed Installation (May 2026 Update)
+Enables live public channel statistics and latest-upload data.
 
-#### Step 1: Download & Extract
-- Click the download button above
-- Download the latest release (autosubscriber-youtube-bot-download)
-- Extract the `.zip` or `.rar` file using WinRAR or 7-Zip
-- Package size: ~45 MB
+1. Create or select a Google Cloud project.
+2. Enable **YouTube Data API v3**.
+3. Create an API key.
+4. Restrict the key to the YouTube Data API and, where suitable, your deployment environment.
+5. Set `YOUTUBE_API_KEY` in Vercel.
 
-#### Step 2: Disable Antivirus (Temporary)
-- **Important:** Antivirus may flag the bot (false positive)
-- Temporarily disable real-time protection
-- The bot is 100% safe — no malware, no data theft
+TubeOps accepts a 24-character channel ID beginning with `UC`. The key stays on the server; it is not exposed to browser code.
 
-#### Step 3: Run the Application
-- Right-click `AutoSubscriber_YouTube_Bot.exe`
-- Select **"Run as Administrator"**
-- Add your YouTube channel URL
-- Add subscriber accounts (or use built-in accounts)
-- Configure proxy settings (optional)
-- Click **"Start Bot"**
+### `PROXY_CHECK_ALLOWLIST` (optional)
 
-**Done! Your YouTube subscriber bot is running — zero cost.**
+A comma-separated list of **exact gateway hostnames** that the deployment is allowed to check:
 
----
+```env
+PROXY_CHECK_ALLOWLIST=gateway.provider.example,backup.provider.example
+```
 
-## 📊 Bot Features Guide
+Behavior:
 
-| Feature | What It Does | Settings |
-|---------|--------------|----------|
-| **Auto-Subscribe** | Adds subscribers automatically | Speed: 1-50 per hour |
-| **Watch Time** | Simulates video watching | Duration: 30 sec - 30 min |
-| **Auto Like** | Likes your videos automatically | Percentage: 0-100% |
-| **Auto Comment** | Posts pre-written comments | Custom comment list |
-| **View Bot** | Increases video view count | Views per video: 100-5000 |
-| **Scheduler** | Runs bot at specific times | Daily / Weekly / Custom |
+- Empty/unset: the endpoint validates gateway syntax only.
+- Configured: the endpoint resolves only exact allowlisted hostnames, rejects private/reserved addresses, and attempts a five-second TCP connection. HTTPS gateways use a verified TLS handshake.
+- The checker does **not** authenticate to a proxy, tunnel traffic, fetch arbitrary URLs, or accept arbitrary targets.
 
----
+This design avoids turning a public Vercel function into an open proxy checker or SSRF primitive. For production, also put the dashboard behind your organization’s authentication layer.
 
-## 📥 System Requirements
+## Proxy import formats
 
-| Component | Requirement |
-|-----------|-------------|
-| **OS** | Windows 10 / 11 (64-bit) |
-| **RAM** | 4 GB (minimum), 8 GB (recommended) |
-| **Storage** | 200 MB free space |
-| **Internet** | Required for bot operation |
-| **Proxy** | Recommended for safety |
-| **Admin Rights** | Recommended |
+One gateway per line; comments beginning with `#` are ignored.
 
----
+```text
+https://user:password@gateway.example.com:8443
+socks5://gateway.example.com:1080
+gateway.example.com:8080:user:password
+gateway.example.com:8080
+```
 
-## ❓ Quick FAQ
+For lines without a scheme, choose the fallback protocol in the import dialog.
 
-**Is this really free?** Yes — completely free. Zero cost. No subscription.
+### Credential handling
 
-**Will YouTube ban my channel?** Use with caution — recommended to use proxies and slow speeds.
+- Proxy passwords exist only in React memory for the current page session.
+- Passwords are removed before writing gateway records to `localStorage`.
+- Passwords are excluded from exports and activity records.
+- The built-in reachability endpoint does not receive or use passwords.
 
-**Is this safe to use?** Yes — no malware, no keyloggers, tested by thousands.
+Browser-local storage is convenient for a single-user deployment, not a shared secrets vault. For multi-user production use, add authentication and an encrypted server-side database or a dedicated secrets manager.
 
-**How many subscribers can I get?** No limit — depends on your settings and accounts.
+## API routes
 
-**Do I need multiple YouTube accounts?** Recommended for best results.
+| Route | Method | Purpose |
+| --- | --- | --- |
+| `/api/youtube/channel?id=UC…` | `GET` | Fetch public channel and latest-upload statistics from YouTube Data API v3. |
+| `/api/proxy-check` | `POST` | Validate gateway configuration; optionally check an allowlisted gateway socket. |
 
-**What are proxies for?** Proxies hide your IP address and prevent detection.
+## Data and privacy model
 
-**Can I get monetized with this?** Tool helps reach requirements — content still matters.
+- Demo/channel state, gateway metadata, policies, workflows, and the last 100 activity entries are browser-local.
+- YouTube API keys stay in Vercel server environment variables.
+- Proxy passwords are never persisted by this app.
+- No audience interactions are performed.
+- No request payload or browsing traffic is logged.
 
-**Is watch time generated?** Yes — bot simulates real watch time.
+## Project structure
 
-**What if YouTube updates?** Bot auto-updates or download new version.
+```text
+app/
+  api/proxy-check/        # allowlisted gateway reachability
+  api/youtube/channel/    # YouTube Data API integration
+  globals.css             # visual system and responsive layout
+components/
+  dashboard-shell.tsx     # interactive dashboard and dialogs
+lib/
+  data.ts                 # demo workspace
+  proxy.ts                # parser, exporter, and routing helpers
+  proxy.test.ts           # helper tests
+  types.ts                # shared domain types
+```
 
-**How to avoid detection?** Use slow speeds, proxies, and randomization.
+## Production follow-ups
 
----
+Before using TubeOps for a team:
 
-## ☑️ Guidelines
+1. Add SSO/authentication (for example, Auth.js or a Vercel access policy).
+2. Move shared configuration to Postgres/KV and encrypt gateway secrets with a managed KMS.
+3. Add per-user authorization and server-side audit retention.
+4. Add rate limiting to API routes.
+5. Keep `PROXY_CHECK_ALLOWLIST` narrow and provider-owned.
+6. Review YouTube API Services Terms and proxy-provider terms for your use case.
 
-- ✅ For channel growth and visibility
-- ✅ For reaching monetization requirements
-- ✅ For testing and educational purposes
-- ✅ No payment ever — lifetime free access
-- ⚠️ Use at your own risk
-- ❌ Do NOT spam or abuse the platform
-- ❌ Do NOT redistribute as paid software
-- ❌ Not for illegal activities
+## License
 
----
-
-## 📚 Learning Resources
-
-| Topic | What You'll Learn |
-|-------|-------------------|
-| **YouTube Algorithm** | How subscriber counts affect rankings |
-| **Proxy Usage** | How to stay anonymous online |
-| **Bot Automation** | How subscriber bots work |
-| **Monetization** | Requirements for YouTube Partner Program |
-| **Channel Growth** | Strategies to grow your channel |
-
----
-
-## 🏁 Summary
-
-Boost your YouTube channel growth with automated subscriber bot for free. **AutoSubscriber YouTube Bot – YouTube Subscriber Growth Tool** gives you auto-subscribe, multi-account support, proxy rotation, watch time simulation, like bot, comment bot, and view bot — zero cost. No payment. No subscription. Just download, add accounts, and start growing.
-
-**One bot. Channel growth. Zero cost.**
-
-<div align="center">
-
-[![Download AutoSubscriber YouTube Bot](https://img.shields.io/badge/Download-8B5CF6?style=for-the-badge&logo=github)](https://github.com/ClampPresident/autosubscriber-youtube-bot/releases/tag/autosubscriber-youtube-bot-download)
-
-</div>
+No license was present in the inherited repository. Add an explicit license before redistributing this fork.
